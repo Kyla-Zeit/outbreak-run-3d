@@ -1,59 +1,54 @@
-# OutbreakRun3d
+# Outbreak Run 3D
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.1.
+**[▶ Play it live](https://kyla-zeit.github.io/outbreak-run-3d/)** — no install needed. Keyboard required; a mouse can also fire.
 
-## Development server
+Outbreak Run 3D is a Three.js-powered 3D zombie survival game built with Angular 21 and TypeScript. You sprint down a three-lane road, dodge and shoot sprite zombies, grab pickups, and hold out through escalating boss waves.
 
-To start a local development server, run:
+## Features
 
-```bash
-ng serve
-```
+- Real-time 3D scene rendered with Three.js, with image-sprite enemies and pickups
+- Three-lane dodging, jumping, shooting, and a pulse-blast ability
+- Enemy variety, including fast runners and damage-soaking brutes
+- Ammo, medical, and energy pickups
+- Particles, escalating waves, and boss pressure
+- Pause, restart, and an in-game help panel
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Controls
 
-## Code scaffolding
+| Input | Action |
+| --- | --- |
+| `A` / `D` or `←` / `→` | Switch lanes |
+| `Space` | Jump |
+| Hold left click or `F` | Fire |
+| `Q` | Pulse blast |
+| `P` | Pause |
+| `R` | Restart |
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Run locally
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+This repository is a complete Angular project.
 
 ```bash
-ng build
+git clone https://github.com/Kyla-Zeit/outbreak-run-3d.git
+cd outbreak-run-3d
+npm install
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Then open the local URL Angular prints, normally `http://localhost:4200`.
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Build
 
 ```bash
-ng test
+npm run build
 ```
 
-## Running end-to-end tests
+The GitHub Pages deployment in `.github/workflows/deploy.yml` builds with the `/outbreak-run-3d/` base path and publishes `dist/outbreak-run-3d/browser`.
 
-For end-to-end (e2e) testing, run:
+## Scope
 
-```bash
-ng e2e
-```
+A portfolio-scale, single-player browser game. It has no backend, accounts, multiplayer, or online leaderboard. The nested `outbreak-run-3d/` folder is an older source kit kept for reference — the playable app is the project at the repository root.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Licence
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+No licence file is included, so no licence to reuse this code is granted.
